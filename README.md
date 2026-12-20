@@ -1,0 +1,1 @@
+DAILY CHECK 更新版。將 index.html 與 README.md 放在 GitHub Pages repository 根目錄。已移除自動匯率查詢與換算；台幣、日幣金額保留原幣別，不再自動轉換。
